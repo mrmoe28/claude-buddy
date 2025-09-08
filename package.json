@@ -1,0 +1,39 @@
+{
+  "name": "claude-buddy",
+  "version": "0.1.0",
+  "description": "Voice-enabled AI assistant for natural conversations with Claude",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "type-check": "tsc --noEmit",
+    "test": "jest",
+    "test:watch": "jest --watch"
+  },
+  "keywords": [
+    "ai",
+    "voice",
+    "claude",
+    "speech-to-text",
+    "text-to-speech",
+    "assistant",
+    "anthropic"
+  ],
+  "author": "mrmoe28",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mrmoe28/claude-buddy.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mrmoe28/claude-buddy/issues"
+  },
+  "homepage": "https://github.com/mrmoe28/claude-buddy#readme",
+  "dependencies": {},
+  "devDependencies": {},
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
