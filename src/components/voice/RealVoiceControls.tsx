@@ -322,6 +322,11 @@ export function RealVoiceControls() {
       
       try {
         await chatApi.sendStreamingMessage(allMessages, async (chunk) => {
+          // Add safety check for chunk
+          if (!chunk || typeof chunk !== 'object') {
+            console.warn('Invalid chunk received:', chunk)
+            return
+          }
           console.log('📨 Received streaming chunk:', chunk.type, chunk.content?.slice(0, 50))
           if (chunk.type === 'content' && chunk.content) {
             fullResponse += chunk.content
