@@ -89,7 +89,7 @@ export const useConversationStore = create<ConversationStore>()(
         )
       },
 
-      updateLastMessage: (content) => {
+      updateLastMessage: (content, searchResults) => {
         const { messages } = get()
         if (messages.length === 0) return
 
@@ -98,6 +98,7 @@ export const useConversationStore = create<ConversationStore>()(
         updatedMessages[updatedMessages.length - 1] = {
           ...lastMessage,
           content,
+          searchResults,
         }
 
         set(
